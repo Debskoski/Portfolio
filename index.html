@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Debora Prophitius – portfolio</title>
+<meta name="claude:search" content="Kleurrijk en professioneel persoonlijk portfolio van een Communicatie en Multimedia Design student. Bezoekers bekijken UX/UI-prototypes uit Figma, immersive projecten en zelfgebouwde websites, met links naar elk prototype en elke site. Warme lay-out met gekleurde projecttegels in koraal, zonnegeel, kobalt en mint, ronde vormen en een vriendelijk schreefloos lettertype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf2,#15131f);--ink:light-dark(#1e1b30,#f6f2ff);--soft:light-dark(#5e5a70,#b8b2cc);--line:light-dark(#ece4d6,#2b2840);--card:light-dark(#ffffff,#1e1b2c);--coral:#ff6b57;--sun:#ffc94a;--blue:#3b5bfd;--mint:#2fc39e;--lilac:#a996ff;--deep:#1e1b30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,50px)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--blue);color:#fff}
+.btn.lite{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.lite:hover{background:var(--ink);color:var(--bg)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
+nav b{font-weight:700;font-size:19px;display:flex;align-items:center;gap:8px}
+nav b i{width:14px;height:14px;border-radius:50%;background:var(--coral);box-shadow:10px 0 0 var(--sun),20px 0 0 var(--blue);margin-right:22px}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:10px 12px;border-radius:999px;text-decoration:none;font-size:16px;color:var(--soft)}
+nav ul a:hover{color:var(--ink);background:var(--line)}
+</style>
+<nav><div class="wrap"><b><i></i>Debora Prophitius</b><ul><li><a href="#werk">UX/UI</a></li><li><a href="#immersive">Immersive</a></li><li><a href="#web">Websites</a></li><li><a href="#over">Over</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:80px 96px}
+.hero .hi{display:inline-block;padding:6px 14px;border-radius:999px;background:color-mix(in srgb,var(--mint) 20%,transparent);color:light-dark(#137a60,#7fe6c8);font-weight:500;font-size:15px;margin-bottom:22px}
+.hero h1{font-size:clamp(46px,7.4vw,92px)}
+.hero h1 .c{color:var(--coral)}.hero h1 .b{color:var(--blue)}
+.hero p{font-size:19px;color:var(--soft);max-width:31em;margin:24px 0 32px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.mosaic{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr));gap:12px;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:center}
+.mosaic figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 20px 40px -22px #1e1b3080;transition:transform .3s}
+.mosaic figure:hover{transform:scale(1.03) rotate(-1deg)}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block}
+.m1{grid-column:1/5;grid-row:1/4}.m2{grid-column:5/7;grid-row:1/3}.m3{grid-column:5/7;grid-row:3/6}.m4{grid-column:1/3;grid-row:4/7}.m5{grid-column:3/5;grid-row:4/7}
+.mosaic .dot{position:absolute;border-radius:50%;z-index:-1}.mosaic .d1{width:26%;aspect-ratio:1;background:var(--coral);top:-6%;left:-6%}.mosaic .d2{width:18%;aspect-ratio:1;background:var(--sun);bottom:-4%;right:-4%}
+.art{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;justify-self:center}
+.art .bg{position:absolute;inset:6% 0 0 8%;background:var(--sun);border-radius:40% 40% 32px 32px}
+.art .dot{position:absolute;border-radius:50%}
+.art .d1{width:24%;aspect-ratio:1;background:var(--coral);top:0;left:0}
+.art .d2{width:15%;aspect-ratio:1;background:var(--blue);bottom:6%;right:-3%}
+.art figure{position:absolute;margin:0;left:16%;right:8%;top:24%;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -20px #1e1b3066}
+.art img{display:block;width:100%;aspect-ratio:8/5;object-fit:cover}
+.art figcaption{padding:10px 16px;font-size:14px;color:#5e5a70;background:#fff}
+.art .tag{position:absolute;left:4%;bottom:14%;background:var(--card);color:var(--ink);border-radius:16px;padding:12px 16px;font-size:14px;box-shadow:0 14px 30px -16px #1e1b3066}
+.art .tag b{display:block;font-size:22px;color:var(--coral)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:48px 64px}}
+</style>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Hoi, ik ben <span class="c">Debora</span>.</h1>
+    <p>Ik ben vierdejaars student Communicatie &amp; Multimedia Design aan de Hogeschool van Amsterdam. Ik maak UX/UI-ontwerpen, immersive ervaringen en visual design: dingen die er goed uitzien én fijn werken.</p>
+    <div class="cta"><a class="btn" href="#werk">Bekijk mijn werk</a><a class="btn lite" href="#contact">Neem contact op</a></div>
+  </div>
+  <div class="mosaic" aria-label="Een greep uit mijn werk">
+    <figure class="m1"><img src="media/tafel.webp" alt="Interactieve rivier-tafel met projectie en houten huisjes"></figure>
+    <figure class="m2"><img src="img/lg_zaal.webp" alt="De cabaretzaal van La Gaîté in AR"></figure>
+    <figure class="m3"><img src="media/ringen.webp" alt="Groen oplichtende lichtringen"></figure>
+    <figure class="m4"><img src="media/anatomie.webp" alt="Projectie van een hart en ribben op een paspop"></figure>
+    <figure class="m5"><img src="img/boeken.webp" alt="Startscherm van de Boekenzoeker-app"></figure>
+    <span class="dot d1"></span><span class="dot d2"></span>
+  </div>
+</div></header>
+
+<style>
+section{padding-block:88px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:44px}
+.head p{margin:0;color:var(--soft);max-width:32em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px}
+.card{display:flex;flex-direction:column;background:var(--card);border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px #1e1b3055}
+.pic{position:relative;aspect-ratio:16/11;overflow:hidden;display:grid;place-items:end center;padding:28px 28px 0}
+.pic.photo{padding:0;place-items:stretch}
+.pic img{position:relative;width:100%;height:100%;object-fit:contain}
+.pic img.bd{position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(22px) brightness(.8);opacity:.9}
+.pic.fit{background:#141320}.pic.fit img{object-fit:contain;object-position:center}
+.body p+p{margin-top:2px}
+.gal .main{position:relative;aspect-ratio:4/3;background:#141320;overflow:hidden}
+.gal .main img,.gal .main video{position:relative;width:100%;height:100%;object-fit:contain;display:block}
+.gal .main img.bd{position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(22px) brightness(.55);transform:scale(1.05)}
+.thumbs{display:flex;gap:6px;padding:8px;overflow-x:auto;background:#1e1b30}
+.thumbs button{flex:none;position:relative;width:56px;height:56px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:#000;opacity:.7}
+.thumbs button.on{border-color:var(--sun);opacity:1}.thumbs button:focus-visible{outline:2px solid var(--sun)}
+.thumbs img{width:100%;height:100%;object-fit:cover}.thumbs span{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:16px;text-shadow:0 1px 4px #000}
+.also{grid-column:1/-1;background:#29253f;border:1px solid #3a3556;border-radius:24px;padding:28px}
+.also h3{font-size:24px;margin-bottom:12px}.also ul{margin:0 0 20px;padding-left:20px;color:#c7c1dc}.also li{margin:6px 0}.also b{color:#f6f2ff;font-weight:600}
+.scr{background:#fff;border-radius:14px 14px 0 0;width:84%;height:82%;padding:8%;display:flex;flex-direction:column;gap:8%;box-shadow:0 -6px 30px -12px #0003}
+.scr.ph{width:42%;height:92%;border-radius:22px 22px 0 0}
+.scr i{height:10%;width:45%;border-radius:6px;background:var(--k)}
+.scr u{height:9%;width:80%;border-radius:6px;background:#1e1b30}
+.scr s{flex:1;border-radius:10px;background:color-mix(in srgb,var(--k) 22%,#fff)}
+.pic .chip{position:absolute;top:16px;left:16px;background:#ffffffe6;color:#1e1b30;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px}
+.body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h3{font-size:24px}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.meta span{font-size:13px;font-weight:500;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--k) 16%,transparent);color:var(--ink)}
+.body p{margin:0;color:var(--soft);font-size:16px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.links .btn{padding:8px 16px;font-size:15px}
+.more{margin-top:40px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--soft)}
+.more span{margin-right:8px}
+@media(max-width:700px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="werk"><div class="wrap">
+  <div class="head"><h2>UX/UI-ontwerp</h2><p>Apps en websites die ik in Figma heb ontworpen. Onder elk project vind je de link naar het klikbare prototype.</p></div>
+  <div class="grid" id="ux"></div>
+  <div class="more" id="more"></div>
+</div></section>
+
+<style>
+#immersive{background:var(--deep);color:#f6f2ff;border-radius:40px 40px 0 0}
+#immersive .head p{color:#c7c1dc}
+#immersive .card{background:#29253f;border-color:#3a3556}
+#immersive .body p{color:#c7c1dc}
+#immersive .meta span{color:#f6f2ff}
+#immersive .btn{background:var(--sun);color:#1e1b30}#immersive .btn.lite{background:transparent;color:#f6f2ff}
+#immersive h2 span{color:var(--sun)}
+</style>
+<section id="immersive"><div class="wrap">
+  <div class="head"><h2>Immersive <span>werk</span></h2><p>Installaties en ervaringen waar je in stapt, met AR, licht, geluid en projectie. Klik op de kleine beelden om meer foto’s en video’s te zien.</p></div>
+  <div class="grid" id="imm"></div>
+</div></section>
+
+<section id="web"><div class="wrap">
+  <div class="head"><h2>Zelf gebouwd</h2><p>Websites en een game die ik in HTML, CSS en JavaScript heb gecodeerd.</p></div>
+  <div class="grid" id="sites"></div>
+</div></section>
+
+<style>
+#over{background:color-mix(in srgb,var(--sun) 28%,var(--bg))}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.about p{font-size:19px;max-width:30em;margin:22px 0 0}
+.about h4{font-size:15px;font-weight:500;color:var(--soft);margin:36px 0 12px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{padding:6px 14px;border-radius:999px;background:var(--card);font-size:15px}
+.skills span.pro{background:var(--ink);color:var(--bg)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 20px;background:var(--card);border-radius:18px;border-left:6px solid var(--k)}
+.tl small{color:var(--soft);font-size:15px}
+.tl b{font-weight:600;display:block}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="over"><div class="wrap about">
+  <div>
+    <h2>Over mij</h2>
+    <p>Ik vind het leuk om creatief bezig te zijn en ideeën om te zetten in iets dat werkt. Het liefst werk ik waar design en technologie samenkomen. Ik heb Media Redactie en Marketing &amp; Communicatie gestudeerd en zit nu in het laatste jaar van Communicatie &amp; Multimedia Design.</p>
+    <h4>Tools en talen (donker = gevorderd)</h4>
+    <div class="skills" id="skills"></div>
+  </div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<style>
+#contact{background:var(--blue);color:#fff;text-align:center;padding-block:100px}
+#contact h2{font-size:clamp(42px,7vw,84px)}
+#contact p{font-size:19px;color:#dfe4ff;margin:20px auto 30px;max-width:30em}
+#contact .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+#contact .btn{background:#fff;color:#1e1b30}#contact .btn:hover{background:var(--sun)}
+#contact .btn.lite{background:transparent;color:#fff}
+#contact .mail{display:block;margin-top:22px;font-size:17px;color:#dfe4ff}
+footer{background:var(--deep);color:#b8b2cc;font-size:14px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#fff}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Zullen we iets moois maken?</h2>
+  <p>Wil je meer weten over mijn werk of samen iets maken? Stuur me gerust een berichtje.</p>
+  <div class="cta"><a class="btn" href="mailto:deboraprophitius@gmail.com">Stuur een mail</a><a class="btn lite" href="https://github.com/Debskoski">GitHub ↗</a></div>
+  <span class="mail">deboraprophitius@gmail.com</span>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Debora Prophitius · Amsterdam</span><a href="#top">Terug naar boven ↑</a></div></footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fig=k=>`https://www.figma.com/proto/${k}/Untitled?node-id=0-1&scaling=scale-down`;
+const C={coral:'#ff6b57',sun:'#ffc94a',blue:'#3b5bfd',mint:'#2fc39e',lilac:'#a996ff'};
+const M=n=>{const s=n.includes('/')?n:'media/'+n;return s.endsWith('.mp4')?{v:s,p:s.replace('.mp4','.jpg')}:{i:s}};
+const media=(m,alt)=>`<img class="bd" src="${m.v?m.p:m.i}" alt="">`+(m.v?`<video src="${m.v}" poster="${m.p}" muted loop playsinline autoplay preload="metadata" aria-label="${esc(alt)}"></video>`:`<img src="${m.i}" alt="${esc(alt)}">`);
+const gal=p=>`<div class="gal"><div class="main">${media(p.g[0],p.t)}</div>${p.g.length>1?`<div class="thumbs">${p.g.map((m,i)=>`<button type="button" data-v="${m.v||''}" data-p="${m.p||''}" data-i="${m.i||''}" data-t="${esc(p.t)}" aria-label="Toon beeld ${i+1} van ${esc(p.t)}" class="${i?'':'on'}">${m.v?`<img src="${m.p}" alt=""><span>▶</span>`:`<img src="${m.i}" alt="">`}</button>`).join('')}</div>`:''}</div>`;
+document.addEventListener('click',e=>{const b=e.target.closest('.thumbs button');if(!b)return;const d=b.dataset,g=b.closest('.gal');g.querySelector('.main').innerHTML=media(d.v?{v:d.v,p:d.p}:{i:d.i},d.t);g.querySelectorAll('.thumbs button').forEach(x=>x.classList.toggle('on',x===b));});
+const shot=(p)=>p.img?`<div class="pic photo"><img class="bd" src="${p.img}" alt=""><img src="${p.img}" alt="Beeld van ${esc(p.t)}"></div>`:`<div class="pic" style="background:${C[p.c]}"><span class="chip">${esc(p.chip||'Figma-prototype')}</span><div class="scr ${p.ph?'ph':''}"><i></i><u></u><s></s></div></div>`;
+const card=p=>`<article class="card" style="--k:${C[p.c]}">${p.g?gal(p):shot(p)}<div class="body"><h3>${esc(p.t)}</h3><div class="meta">${p.m.split(' · ').map(x=>`<span>${esc(x)}</span>`).join('')}</div>${[].concat(p.d).map(x=>`<p>${esc(x)}</p>`).join('')}<div class="links">${p.l.map(([n,u],i)=>`<a class="btn ${i?'lite':''}" href="${u}">${esc(n)} ↗</a>`).join('')}</div></div></article>`;
+const ux=[
+ {t:'Boekenzoeker',g:['img/boeken.webp','img/bk_genres.webp','img/bk_leeftijd.webp','img/bk_niveau.webp'].map(M),c:'mint',img:'img/boeken.webp',m:'Tablet-app · Gemeente Amsterdam',d:['Een app voor de bibliotheek die jongeren helpt een boek te vinden dat echt bij ze past. Ik ontwierp een speelse keuzeflow in vier stappen: genres, leeftijdscategorie, leesniveau en soort boek, met de vraag of je leest voor je leeslijst.','Het startscherm met rondzwevende boekcovers maakt meteen nieuwsgierig; daarna leidt een duidelijke stappenbalk je naar je persoonlijke boekentips.'],u:'https://www.figma.com/design/mH1E8VLCMVGYHdGObkNxfS/Untitled?node-id=0-1'},
+ {t:'Steppie',g:['img/steppie.webp','img/st_kaart.webp','img/st_info.webp','img/st_rit.webp'].map(M),c:'coral',img:'img/steppie.webp',m:'iOS-app · mobiliteit',d:['Een app om een deelstep te vinden, te reserveren en te betalen. Op de kaart zie je de steps bij jou in de buurt, met afstand, actieradius en tarieven per minuut.','Ik ontwierp de hele flow: van reserveren en je ritgeschiedenis tot betalen met je Steppie-balans, Apple Pay of iDEAL. De genummerde punten in de schermen laten zien waar je kunt klikken.'],k:'vWwJEPpix8cMKQ74NBS9mu',u:'https://www.figma.com/design/vWwJEPpix8cMKQ74NBS9mu/Untitled?node-id=0-1'},
+ {t:'GamingLegendsHub',g:['img/gaming.webp','img/gm_profiel.webp','img/gm_login.webp'].map(M),c:'lilac',img:'img/gaming.webp',m:'Desktop · community',d:['"Waar gamers legenden worden": een platform waar je je aanmeldt voor gametoernooien. Met een donkere, sterrenhemel-achtige stijl die past bij de doelgroep.','Spelers hebben een profiel met gewonnen toernooien, vrienden en uitgelichte games, en kunnen elkaar vinden op het forum.'],k:'AFrWbQ5FFKFZfCCKAe41Bi'},
+ {t:'Public City Jazz',g:['img/jazz.webp','img/jz_mobiel.webp','img/jz_overzicht.webp'].map(M),c:'sun',img:'img/jazz.webp',m:'Responsive · Gemeente Rotterdam',d:['De opdracht was om een one-pager te maken in de huisstijl van Gemeente Rotterdam, ontworpen voor verschillende apparaten. Ik koos voor Public City Jazz, een gratis jazzavond met aanstormend talent van Codarts, en ontwierp de pagina voor mobiel, tablet en laptop.','Binnen de groene huisstijl van de gemeente zette ik roze accenten, en de pagina toont de line-up, een animatie, reviews van bezoekers, een kaart en een aanmeldformulier.'],k:'IaP4QpgdgpCFuDZf3nuWlL',u:'https://www.figma.com/design/IaP4QpgdgpCFuDZf3nuWlL/Untitled?node-id=0-1'},
+ {t:'Student City',g:['img/studentcity.webp','img/sc_kamer.webp','img/sc_forum.webp','img/sc_abo.webp'].map(M),c:'blue',img:'img/studentcity.webp',m:'Desktop · wireframe',d:['Een platform om studentenkamers onder te huren, uitgewerkt als klikbare wireframe met twaalf schermen.','Bijzonder is de "fun-meter": verhuurders geven aan hoe gezellig het huis is, zodat je niet alleen op prijs maar ook op sfeer kunt kiezen. Verder: slimme filters, een forum, tips per studentenstad en een abonnement.'],k:'afjeU0VWmemrnYH9EGv06X',u:'https://www.figma.com/design/afjeU0VWmemrnYH9EGv06X/Untitled?node-id=1-2'},
+ {t:'Deboras BBQ Chicken Pizza',g:['img/pizza.webp','img/pz_pagina.webp'].map(M),c:'coral',img:'img/pizza.webp',m:'Website · illustratie',d:['Een website voor een (eigen bedachte) pizzazaak, met een zelfgetekend pizzapuntje als mascotte en een warme, retro kleurenset.','Ik ontwierp de illustraties, de typografie en de navigatie naar menu en contact.'],k:'yPEtlQ3S56FBQSge577WRf'},
+ {t:'Heel Holland Kookt',g:['img/hhk_home.webp','img/hhk_recept.webp','img/hhk_recepten.webp','img/hhk_vrienden.webp'].map(M),c:'mint',m:'Kook-app · lo-fi prototype',d:['Een lo-fi prototype van een kook-app, gemaakt in Figma. De app is een compleet kookplatform waar je makkelijk recepten vindt en bereidt: van het recept van de dag tot je eigen favorieten.','Ik deed onderzoek naar populaire kook-apps en -websites en maakte een wireframe van de layout en structuur. In het prototype zitten recepten zoeken en filteren, stap-voor-stap kookinstructies, maaltijdplanning met een boodschappenlijst en sociale functies om met vrienden recepten en kookherinneringen te delen.'],l:[]},
+{t:'Reis-app',g:['img/ra_login.webp','img/ra_start.webp','img/ra_loading.webp','img/ra_error.webp','img/ra_plan.webp','img/ra_plekken.webp','img/ra_wf_start.webp','img/ra_wf_plan.webp','img/ra_wf_plekken.webp'].map(M),c:'mint',m:'App · wireframes · eindontwerp',d:['Een reis-app waarmee je je backpackreis plant en deelt. Je kiest een land en de plekken die je wilt bezoeken, geeft aan hoeveel dagen je hebt en wat je budget is, en de app maakt er een route voor je van. Op je profiel zie je je geplande reizen en kun je andere reizigers volgen.','Ik begon met grijze wireframes om de structuur en de flow uit te werken, en maakte daarna het eindontwerp met een frisse lichtblauwe stijl, eigen reisfoto’s en een geïllustreerde wereldbol. Ook ontwierp ik een laad- en een foutscherm. In de beelden zie je eerst het eindontwerp en daarna de wireframes.'],k:'4JgXVoxUmtUE0KiwzXKbJ3',l:[['Bekijk het eindontwerp','https://www.figma.com/design/4JgXVoxUmtUE0KiwzXKbJ3/Untitled?node-id=23-986'],['Bekijk de wireframes','https://www.figma.com/design/4JgXVoxUmtUE0KiwzXKbJ3/Untitled?node-id=1-41']]}
+];
+document.getElementById('ux').innerHTML=ux.map(p=>card({...p,l:p.l||[['Bekijk het prototype',p.u||fig(p.k)]]})).join('');
+document.getElementById('more').innerHTML='';
+const imm=[
+ {t:'Interactieve rivier-tafel',c:'blue',m:'Eindproject · Unity · projectie',g:['tafel.webp','expo.webp','camera.webp','unity.webp','blokjes.webp','lagen.webp','laser.webp','bergen.webp'].map(M),d:['Voor het Watermuseum ontwierp en bouwde ik een interactieve tafel. Van bovenaf projecteert een beamer een landschap met een rivier op de tafel, en bezoekers zetten houten blokjes neer: huisjes, een dam, een brug en een school.','Een camera herkent de blokjes aan hun kleur en in Unity reageert het water erop. Zet je een dam in de rivier, dan stroomt het water anders. Ik verfde de blokjes in kleuren die goed zichtbaar blijven onder de projectie, tekende de berg laag voor laag in Illustrator, testte eerst een prototype van afvalhout en lasersneed daarna de definitieve bergen, die ik wit verfde. Op de expo speelden vooral kinderen er enthousiast mee.']},
+ {t:'La Gaîté – terug in de tijd',c:'sun',m:'AR · geluid · storytelling',g:['img/lg_zaal.webp','img/lg_muur.webp','img/lg_tafels.webp','img/lagaite.webp'].map(M),d:['Een AR-ervaring in de browser waarin je met je telefoon door de cabaretzaal van Tuschinski loopt, zoals die was vóór de brand van 1941.','Om je heen hoor je rinkelende glazen, pratende gasten en een orkest, en een ober spreekt je aan. Ik bouwde het met 8th Wall en ruimtelijk geluid; de stem van de ober maakte ik met ElevenLabs.'],l:[['Probeer het','https://debskoski.github.io/BackIntime/'],['Code','https://github.com/Debskoski/BackIntime']]},
+ {t:'Lichtringen',c:'lilac',m:'Light Art · Arduino · Resolume',g:['ringen.mp4','ringen.webp','setup.webp','arduino.webp','resolume.webp'].map(M),d:['Een lichtinstallatie van borduurringen met doorzichtige stof, waarop een beamer cirkels projecteert. Doordat de stof licht doorlaat, lijken de ringen te zweven en zie je de cirkels in lagen achter elkaar.','Ik maakte de installatie interactief met een Arduino en een afstandssensor, gekoppeld aan Resolume: houd je je hand dichtbij, dan worden de ringen kleiner, ga je verder weg, dan groeien ze. Een ledstrip geeft daarbij extra licht.']},
+ {t:'Zichtbaar geluid',c:'coral',m:'Sound · experiment',g:['zout.mp4','zout2.webp','zout1.webp'].map(M),d:['Een installatie die geluid zichtbaar maakt. Op een plaat boven een speaker ontstaan door de trillingen bij elke frequentie andere patronen in het zout.','Ik probeerde fijn zout, suiker en zand, maar pas met grof zout ontstonden duidelijke figuren. Ik bouwde de speaker in een zwarte kast met ledjes en schreef op welke frequenties welke patronen maakten. Bezoekers van de expo kregen oordopjes, omdat de hoge tonen echt pijn deden aan je oren.']},
+ {t:'Van binnen',c:'mint',m:'Projection mapping',g:['anatomie.webp','paspop_kleur.webp','paspop_wit.webp','been.webp'].map(M),d:['Projection mapping op een paspop, die laat zien wat er in iemand gebeurt: een kloppend hart, ribben en emoties die van binnen veranderen.','Ik schuurde de bonte paspop en spoot hem wit, zodat de projectie goed zichtbaar werd. Daarna maakte ik de visuals voor een kort filmpje en mapte ik ze punt voor punt op de vormen van het lichaam.']},
+ {t:'Immersive Lab',c:'sun',m:'TouchDesigner · 360° projectie',g:['labkamer.mp4','lab_kamer.webp','td.webp','lab.webp'].map(M),d:['Een ruimte waarin je helemaal ondergedompeld wordt: op alle muren en de vloer van het Immersive Lab worden visuals geprojecteerd.','Ik maakte in TouchDesigner visuals van deeltjes die meebewegen met het geluid, met het gevoel alsof je onder water bent. Met de mapping-tool verdeelde ik het beeld over de muren, de deur, het raam en de vloer.']},
+ {t:'Devious Dungeon Dabloons',c:'lilac',m:'Spelontwerp · makerslab · promovideo',g:['img/ddd_spel.webp','img/ddd_kaarten.webp','img/ddd_kist.webp','img/ddd_bord.webp','img/ddd_test.webp'].map(M),d:['Een avontuurlijk spel met piraten- en dungeon-thema dat ik in een groepje heb ontworpen en uitgewerkt. Spelers reizen langs geïllustreerde locatiekaarten en verzamelen dabloons in een schatkist.','Alles maakten we zelf in het makerslab: een lasergesneden houten doos met gegraveerd doodshoofdlogo, de speelkaarten met eigen illustraties, de speelstukken en een gegraveerd houten bord. Ook maakten we een promovideo en een website voor het spel.'],l:[['Bekijk de spelwebsite','https://joelianvh.github.io/DeviousDungeonDabloons/index.html']]},
+ {t:'Kinetische drums',c:'coral',m:'Kinetic Art · Arduino',g:['drums1.mp4','drums2.mp4','drums3.mp4'].map(M),d:['Een kinetisch kunstwerk van zelfgemaakte trommels met drumstokken die vanzelf bewegen.','Een motor, aangestuurd door een Arduino, tilt de drumstokken op en laat ze weer vallen. Onder de trommels zitten knoppen die de stokken moeten raken; omdat de stokken te licht waren, maakte ik ze zwaarder met stukjes ijzer, zodat de knoppen goed reageerden.']},
+ {t:'Videomapping op een maquette',c:'blue',m:'Projection mapping · NDSM',g:['mapping.mp4','mapmapper.webp','doos.webp'].map(M),d:['Een maquette van een loods op het NDSM-terrein in Amsterdam, gemaakt van karton, waarop we met twee beamers beelden projecteerden.','Ik deed het grafische werk: ik knipte foto’s van het NDSM-terrein uit, maakte er een collage van en mapte die in de mapping-software op elke kant van het gebouw.']}
+];
+document.getElementById('imm').innerHTML=imm.map(p=>`<article class="card" style="--k:${C[p.c]}">${gal(p)}<div class="body"><h3>${esc(p.t)}</h3><div class="meta">${p.m.split(' · ').map(x=>`<span>${esc(x)}</span>`).join('')}</div>${p.d.map(x=>`<p>${esc(x)}</p>`).join('')}${p.l?`<div class="links">${p.l.map(([n,u],i)=>`<a class="btn ${i?'lite':''}" href="${u}">${esc(n)} ↗</a>`).join('')}</div>`:''}</div></article>`).join('');
+const sites=[
+ {t:'Viva Vintage',g:['img/vintage_fig.webp','img/vv_overzicht.webp','img/vintage.webp'].map(M),c:'coral',img:'img/vintage_fig.webp',fit:1,m:'Alleen voor mobiel · HTML · CSS',d:['Website voor een vintage kledingwinkel, met pagina’s over inspiratie en duurzaam shoppen.','De site is bewust alleen ontworpen voor telefoongebruikers: ik ontwierp hem eerst in Figma op een telefoonscherm en bouwde hem daarna mobile-only in HTML en CSS.'],l:[['Bekijk site','https://debskoski.github.io/vivavintage/'],['Ontwerp in Figma',fig('NXUh6xTOUdYR6h2fCNqJ1s')],['Code','https://github.com/Debskoski/vivavintage']]},
+ {t:'Rat-spel',g:['img/rat.webp'].map(M),c:'mint',img:'img/rat.webp',m:'JavaScript-game',d:['Een virtueel huisdier in de browser. Geef je rat eten, laat hem slapen en speel met hem, voordat zijn honger-, slaap- of verveelmeter leegloopt.','Ik programmeerde de meters en de acties in JavaScript en voegde geluidjes toe voor elke actie.'],r:'rat-spel'},
+ {t:'Backpacken met Debora',g:['img/bp_nyc.webp','img/bp_panama.webp','img/bp_kaart.webp'].map(M),c:'blue',img:'img/waterval.webp',m:'Reiswebsite · eigen foto’s',d:['Een reiswebsite over mijn backpackroute door Amerika, Costa Rica, Panama en Aruba.','Met mijn eigen foto’s en filmpjes, een routekaart en tips per land.'],r:'backpackenmetdebora'},
+ {t:'Girlscene, nagebouwd',g:['img/girlscene.webp'].map(M),c:'coral',img:'img/girlscene.webp',m:'Responsive front-end',d:['De homepage en een artikelpagina van Girlscene opnieuw gebouwd als responsive website.','Ik lette vooral op hoe de layout meeschaalt van telefoon naar desktop en hield een procesverslag bij in de README.'],r:'FVD'}
+];
+document.getElementById('sites').innerHTML=sites.map(p=>card({...p,l:p.l||[['Bekijk site',`https://debskoski.github.io/${p.r}/`],['Code',`https://github.com/Debskoski/${p.r}`]]})).join('');
+const sk=[['Figma',1],['Premiere Pro',1],['Final Cut Pro',1],['Lightroom',1],['Canva',1],['Photoshop'],['Illustrator'],['Unity'],['TouchDesigner'],['HTML, CSS, JS'],['Nederlands',1],['Engels',1]];
+document.getElementById('skills').innerHTML=sk.map(([s,p])=>`<span class="${p?'pro':''}">${esc(s)}</span>`).join('');
+const tl=[['2023 – nu','Communicatie & Multimedia Design','Hogeschool van Amsterdam'],['2026 – nu','Service employee','Pathé Tuschinski'],['2025','Stage marketing & communicatie','Cinekid'],['2017 – 2026','Teamleider','Action, Harderwijk'],['2019 – 2020','Stage content marketing','United Wardrobe'],['2018 – 2021','Media Redactie','ROC Midden Nederland']];
+document.getElementById('tl').innerHTML=tl.map(([w,a,b],i)=>`<li style="--k:${Object.values(C)[i%5]}"><small>${esc(w)}</small><div><b>${esc(a)}</b><small>${esc(b)}</small></div></li>`).join('');
+}
+</script>
+</body>
+</html>
